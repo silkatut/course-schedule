@@ -1,7 +1,5 @@
 # Course Schedule Campus Demo
 
-Released under the [MIT license](LICENSE).
-
 Open the project in Android Studio and launch the app on an Android device or emulator. Use file import to select [the fictional campus schedule](demo/campus-schedule.csv). The example uses English weekday names and course periods. The CSV importer also accepts the common abbreviations Tues, Thur and Thurs in this adaptation.
 
 ---
@@ -10,7 +8,6 @@ Open the project in Android Studio and launch the app on an Android device or em
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-176B5B)](https://developer.android.com/)
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.9.10-7F52FF)](https://kotlinlang.org/)
-[![License](https://img.shields.io/badge/License-MIT-D29436)](LICENSE)
 
 晴课表是一款本地优先的 Android 课程表应用，方便日常看课、排课和导入。课程数据保存在本机，无需注册账号或使用自建服务器。
 
