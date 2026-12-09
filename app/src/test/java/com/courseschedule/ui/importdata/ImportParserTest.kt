@@ -15,6 +15,7 @@ class ImportParserTest {
     @Test
     fun csvAcceptsCommonEnglishWeekdayAbbreviations() {
         val csv = """
+            Course,Teacher,Room,Day,Start Section,End Section,Start Week,End Week
             Web Applications,Demo Instructor,B-110,Tues,3,4,1,16
             Statistics,Demo Instructor,A-310,Thur,3,4,1,16
             Data Systems,Demo Instructor,C-305,Thurs,5,6,1,16
