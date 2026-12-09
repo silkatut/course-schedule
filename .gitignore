@@ -1,0 +1,40 @@
+# Android Studio and local tooling
+.idea/
+*.iml
+.gradle/
+.kotlin/
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Build outputs
+**/build/
+*.apk
+*.aab
+
+# Local runtimes and Codex working files
+.jdk*/
+.codex-tmp/
+.playwright-cli/
+
+# Local reverse-engineering and research caches
+/apk_unpack_*/
+/analysis/schedule-ui-import-fixes-*/
+/analysis/unpacked-adapter-audit-*/
+/analysis/ziyan-url-recovery-*/*.json
+!/analysis/ziyan-url-recovery-*/verified_urls.json
+/analysis/ziyan-url-recovery-*/ricraft-wakeup-schedule/
+
+# Signing credentials and environment files
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+.env
+.env.*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini

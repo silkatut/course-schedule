@@ -1,0 +1,19 @@
+<resources>
+    <color name="study_background">@color/background</color>
+    <color name="study_soft_surface">@color/surface_variant</color>
+    <color name="study_selected_surface">@color/primary_container</color>
+    <color name="study_accent">@color/primary</color>
+    <color name="study_on_accent">@color/on_primary</color>
+    <color name="study_text">@color/text_primary</color>
+    <color name="study_text_secondary">@color/text_secondary</color>
+    <color name="study_divider">@color/divider</color>
+    <color name="study_today">@color/reference_warm_accent</color>
+    <color name="study_today_surface">@color/reference_warm_surface</color>
+    <color name="study_today_selected">@color/course_amber</color>
+    <color name="study_upcoming">@color/reference_teal_accent</color>
+    <color name="study_upcoming_surface">@color/reference_teal_surface</color>
+    <color name="study_upcoming_selected">@color/course_teal</color>
+    <color name="study_all_surface">@color/reference_blue_surface</color>
+    <color name="study_all_selected">@color/primary</color>
+    <color name="study_danger">#FF9C94</color>
+</resources>

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.courseschedule.ui.ScheduleRootLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_schedule_screen"
+    tools:context=".ui.MainActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="96dp"
+        android:background="@android:color/transparent"
+        android:elevation="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.courseschedule.ui.DateHeaderView
+            android:id="@+id/dateHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="8dp" />
+    </com.google.android.material.appbar.MaterialToolbar>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvProjectLink"
+        android:layout_width="0dp"
+        android:layout_height="24dp"
+        android:layout_marginEnd="96dp"
+        android:background="@drawable/control_focus"
+        android:clickable="true"
+        android:contentDescription="@string/open_source_header_link"
+        android:ellipsize="end"
+        android:focusable="true"
+        android:gravity="center"
+        android:maxLines="1"
+        android:paddingHorizontal="2dp"
+        android:text="@string/project_repository_short"
+        android:textColor="@color/schedule_accent"
+        android:textSize="8sp"
+        app:autoSizeMaxTextSize="8sp"
+        app:autoSizeMinTextSize="6sp"
+        app:autoSizeStepGranularity="1sp"
+        app:autoSizeTextType="uniform"
+        app:layout_constraintBottom_toBottomOf="@id/toolbar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_percent="0.36"  android:stateListAnimator="@animator/press_feedback_row" />
+
+    <View
+        android:id="@+id/toolbarDivider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="@color/toolbar_divider"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
+
+    <LinearLayout
+        android:id="@+id/weekSelector"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:layout_marginHorizontal="18dp"
+        android:background="@drawable/bg_reference_week"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toBottomOf="@id/toolbarDivider">
+
+        <ImageButton
+            android:id="@+id/btnPreviousWeek"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/control_focus"
+            android:contentDescription="@string/previous_week"
+            android:padding="8dp"
+            android:src="@drawable/ic_chevron_left"
+            app:tint="@color/text_secondary"  android:stateListAnimator="@animator/press_feedback_icon" />
+
+        <LinearLayout
+            android:id="@+id/weekInfo"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/control_focus"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical" android:stateListAnimator="@animator/press_feedback_row">
+
+            <TextView
+                android:id="@+id/tvCurrentWeek"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/week_one"
+                android:textColor="@color/text_primary"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvWeekContext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                android:gravity="center"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"
+                tools:text="本周 · 08.03-08.09" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnNextWeek"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/control_focus"
+            android:contentDescription="@string/next_week"
+            android:padding="8dp"
+            android:src="@drawable/ic_chevron_right"
+            app:tint="@color/text_secondary"  android:stateListAnimator="@animator/press_feedback_icon" />
+    </LinearLayout>
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/weekProgress"
+        android:layout_width="0dp"
+        android:layout_height="2dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="12dp"
+        android:indeterminate="false"
+        app:indicatorColor="@color/reference_blue_accent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/weekSelector"
+        app:trackColor="@color/progress_track"
+        app:trackCornerRadius="1dp"
+        app:trackThickness="2dp" />
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/weekPager"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@android:color/transparent"
+        android:clipToPadding="false"
+        android:orientation="horizontal"
+        android:paddingTop="0dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/weekProgress" />
+
+    <com.courseschedule.ui.CourseContinuityOverlay
+        android:id="@+id/courseContinuityOverlay"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:importantForAccessibility="no"
+        app:layout_constraintTop_toTopOf="@id/weekPager"
+        app:layout_constraintBottom_toBottomOf="@id/weekPager"
+        app:layout_constraintStart_toStartOf="@id/weekPager"
+        app:layout_constraintEnd_toEndOf="@id/weekPager" />
+
+    <View
+        android:id="@+id/weekProgressThumb"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:alpha="0"
+        android:background="@drawable/bg_week_progress_thumb"
+        android:elevation="2dp"
+        android:scaleX="0.65"
+        android:scaleY="0.65"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@id/weekProgress"
+        app:layout_constraintStart_toStartOf="@id/weekProgress"
+        app:layout_constraintTop_toTopOf="@id/weekProgress" />
+
+    <View
+        android:id="@+id/weekProgressTouchTarget"
+        android:layout_width="0dp"
+        android:layout_height="32dp"
+        android:background="@android:color/transparent"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="@id/weekProgress"
+        app:layout_constraintEnd_toEndOf="@id/weekProgress"
+        app:layout_constraintStart_toStartOf="@id/weekProgress"
+        app:layout_constraintTop_toTopOf="@id/weekProgress" />
+
+    <com.courseschedule.ui.ScheduleNavigationGlass
+        android:id="@+id/navigationGlass"
+        android:layout_width="0dp"
+        android:layout_height="108dp"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:background="@android:color/transparent"
+        android:elevation="0dp"
+        app:itemActiveIndicatorStyle="@style/CourseScheduleBottomNavigationActiveIndicator"
+        app:itemIconSize="22dp"
+        app:itemIconTint="@color/nav_item_color"
+        app:itemRippleColor="@color/control_focus_overlay"
+        app:itemTextColor="@color/reference_nav_text"
+        app:labelVisibilityMode="labeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/menu_bottom_navigation"
+        app:itemTextAppearanceActive="@style/CourseSchedule.NavigationLabel" app:itemTextAppearanceInactive="@style/CourseSchedule.NavigationLabel"
+        app:itemPaddingTop="12dp" app:itemPaddingBottom="12dp"
+        app:itemHorizontalTranslationEnabled="false" />
+
+</com.courseschedule.ui.ScheduleRootLayout>

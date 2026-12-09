@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主题颜色 -->
+    <color name="primary">#2874D0</color>
+    <color name="primary_variant">#1D5DAE</color>
+    <color name="primary_container">#E4EEFC</color>
+    <color name="secondary">#C5852B</color>
+    <color name="secondary_variant">#96621E</color>
+
+    <!-- 背景颜色 -->
+    <color name="background">#F6F8FC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#EDF2F8</color>
+    <color name="navigation_surface">#FFFFFF</color>
+    <color name="navigation_outline">#DCE5F0</color>
+    <color name="schedule_background_start">#F3F3FB</color>
+    <color name="schedule_background_end">#DFE9F7</color>
+    <color name="toolbar_divider">#00FFFFFF</color>
+    <color name="progress_track">#E9E9E9</color>
+    <color name="error">#B3261E</color>
+
+    <!-- 文字颜色 -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#2B1B00</color>
+    <color name="on_background">#1C2733</color>
+    <color name="on_surface">#1C2733</color>
+    <color name="text_primary">#1C2733</color>
+    <color name="text_secondary">#5A697A</color>
+    <color name="text_tertiary">#687788</color>
+
+    <!-- 课程表颜色 -->
+    <color name="course_red">#E78387</color>
+    <color name="course_pink">#DD86A8</color>
+    <color name="course_purple">#A58BE2</color>
+    <color name="course_deep_purple">#8F82D3</color>
+    <color name="course_indicate">#819DDB</color>
+    <color name="course_blue">#68A6DA</color>
+    <color name="course_light_blue">#73B4DE</color>
+    <color name="course_cyan">#70C2C7</color>
+    <color name="course_teal">#68B8A8</color>
+    <color name="course_green">#7BB38C</color>
+    <color name="course_light_green">#9CB97B</color>
+    <color name="course_lime">#B0BE73</color>
+    <color name="course_yellow">#CDB36C</color>
+    <color name="course_amber">#DAA56E</color>
+    <color name="course_orange">#E28C70</color>
+    <color name="course_brown">#B39182</color>
+
+    <!-- 课程颜色数组 -->
+    <array name="course_colors">
+        <item>@color/course_red</item>
+        <item>@color/course_pink</item>
+        <item>@color/course_purple</item>
+        <item>@color/course_deep_purple</item>
+        <item>@color/course_indicate</item>
+        <item>@color/course_blue</item>
+        <item>@color/course_light_blue</item>
+        <item>@color/course_cyan</item>
+        <item>@color/course_teal</item>
+        <item>@color/course_green</item>
+        <item>@color/course_light_green</item>
+        <item>@color/course_lime</item>
+        <item>@color/course_yellow</item>
+        <item>@color/course_amber</item>
+        <item>@color/course_orange</item>
+        <item>@color/course_brown</item>
+    </array>
+
+    <!-- 其他 -->
+    <color name="divider">#E1E8F0</color>
+    <color name="today_highlight">#DFECFF</color>
+    <color name="current_week_indicator">@color/primary</color>
+    <color name="detail_week">#247766</color>
+    <color name="detail_time">#96621E</color>
+    <color name="detail_teacher">#205FAE</color>
+    <color name="detail_room">#AA4259</color>
+    <color name="switch_track_checked">#802874D0</color>
+    <color name="switch_track_unchecked">#66778899</color>
+    <color name="quick_add_fill">@color/primary</color>
+    <color name="quick_add_outline">@color/on_primary</color>
+    <color name="quick_add_grip">@color/on_primary</color>
+    <color name="quick_add_button">@color/surface</color>
+    <color name="quick_add_plus">@color/primary</color>
+
+    <!-- 应用图标背景色 -->
+    <color name="ic_launcher_background">#151515</color>
+</resources>
