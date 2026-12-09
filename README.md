@@ -109,7 +109,3 @@ app/src/main/java/com/courseschedule/
 ## 参与贡献
 
 提交问题前请先搜索现有 Issue。代码贡献流程、分支命名和检查命令见 [CONTRIBUTING.md](CONTRIBUTING.md)。参与本项目即表示同意遵守 [行为准则](CODE_OF_CONDUCT.md)。
-
-## 许可证
-
-本项目使用 [MIT License](LICENSE)。
